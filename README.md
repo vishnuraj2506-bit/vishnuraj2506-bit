@@ -1,31 +1,26 @@
-# Hi, I'm Vishnu Raj 👋
+name: Generate snake
 
-### Aspiring Data Analyst | B.Tech Artificial Intelligence & Data Science
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
 
-I'm a recent B.Tech graduate passionate about Data Analytics, Python, SQL, and transforming raw data into meaningful business insights.
+permissions:
+  contents: write
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science
-- 📊 Interested in Data Analytics and Business Intelligence
-- 🐍 Working with Python, Pandas and SQL
-- 📈 Building interactive dashboards using Power BI
-- 🚀 Developing real-world analytics projects
-- 🌱 Continuously learning and improving my technical skills
-
-### 🛠️ Technical Skills
-
-- **Programming:** Python, SQL
-- **Data Analytics:** Pandas, NumPy, Matplotlib
-- **Visualization:** Power BI, Excel
-- **Database:** MySQL, Oracle SQL, MongoDB
-- **Tools:** Git, GitHub, VS Code
-
-### 🚀 Featured Projects
-
-- **Fraud Detection Analytics** – Data analysis to identify suspicious financial transactions.
-- **Personal Blog Website** – A responsive website built using web technologies.
-- **E-commerce Website** – A frontend web development project.
-
-### 📫 Connect With Me
-
-- GitHub: https://github.com/vishnuraj2506-bit
-
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-contribution-grid-snake.svg
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
