@@ -1,81 +1,79 @@
-<div align="center">
+<p align="center">
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Vishnu Raj — Data Analyst, Software Engineer & Full Stack Developer" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vishnu%20Raj&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Data%20Analyst%20%7C%20Full%20Stack%20Developer&descAlignY=58" width="100%" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vishnuraj2506-bit&label=PROFILE%20VIEWS&color=3B82F6&style=flat-square" alt="Profile views" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vishnu+Raj+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Python+%7C+SQL+%7C+Power+BI;Data+Analyst+%26+Full+Stack+Developer;Turning+raw+data+into+insights" alt="Typing intro" />
+<p align="center">
+  <img src="./profile/cards/02-about.svg" width="100%" alt="About Vishnu Raj" />
+</p>
 
-<img src="./dashboard.svg" width="100%" alt="Animated terminal and chart" />
+<p align="center">
+  <img src="./profile/cards/03-stack.svg" width="100%" alt="Technical Skills — Data Analytics & Full Stack Development" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnuraj2506-bit)
-![Profile views](https://komarev.com/ghpvc/?username=vishnuraj2506-bit&style=for-the-badge&color=1f6feb)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,react,redux,java,spring,postgres,mongodb,git,github,vscode&theme=dark" alt="Technology Icons" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=3B82F6" alt="SQL" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-111827?style=for-the-badge&logoColor=A855F7" alt="PL/SQL" />
+  <img src="https://img.shields.io/badge/SQL*Plus-111827?style=for-the-badge&logoColor=22D3EE" alt="SQL*Plus" />
+  <img src="https://img.shields.io/badge/SQL*Loader-111827?style=for-the-badge&logoColor=3B82F6" alt="SQL*Loader" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=34D399" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Power_BI-111827?style=for-the-badge&logo=powerbi&logoColor=FACC15" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Jira-111827?style=for-the-badge&logo=jira&logoColor=38BDF8" alt="Jira" />
+  <br />
+  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=22D3EE" alt="React" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-111827?style=for-the-badge&logo=redux&logoColor=C084FC" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=F89820" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-111827?style=for-the-badge&logo=springboot&logoColor=34D399" alt="Spring Boot" />
+</p>
 
-<img src="./divider.svg" width="100%" alt="" />
+<p align="center">
+  <img src="./profile/cards/04-stats.svg" width="49%" alt="Vishnu Raj GitHub Stats" />
+  <img src="./profile/cards/04-languages.svg" width="49%" alt="Most Used Languages" />
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <img src="./profile/cards/05-streak.svg" width="100%" alt="GitHub Contribution Streak" />
+</p>
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science
-- 📊 Data Analyst with an interest in Business Intelligence
-- 💻 Full Stack Developer building web applications
-- 🐍 Working with Python, Pandas and SQL
-- 📈 Building interactive dashboards using Power BI
-- 🚀 Developing real-world analytics projects
-- 🌱 Continuously learning and improving my technical skills
+<p align="center">
+  <img src="./profile/cards/06-contributions.svg" width="100%" alt="GitHub Contribution Graph" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution Activity — Last 60 Days" />
+</p>
 
-<img src="./info-card.svg" width="49%" alt="Profile info card" />
-<img src="./coding.svg" width="49%" alt="Coding animation" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vishnuraj2506-bit/vishnuraj2506-bit/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/vishnuraj2506-bit/fraud-detection-analytics"><img src="./profile/cards/08-repo-1.svg" width="49%" alt="fraud-detection-analytics" /></a>
+  <a href="https://github.com/vishnuraj2506-bit/LibraryManagement"><img src="./profile/cards/08-repo-2.svg" width="49%" alt="LibraryManagement" /></a>
+  <a href="https://github.com/vishnuraj2506-bit/tiller-hub"><img src="./profile/cards/08-repo-3.svg" width="49%" alt="tiller-hub" /></a>
+  <a href="https://github.com/vishnuraj2506-bit/face_book"><img src="./profile/cards/08-repo-4.svg" width="49%" alt="face_book" /></a>
+</p>
 
-<img src="./divider.svg" width="100%" alt="" />
+<p align="center">
+  <a href="mailto:vishnuraj2506@gmail.com"><img src="./profile/cards/09-link-1-email.svg" width="32%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/vishnurajv-ai/"><img src="./profile/cards/09-link-2-linkedin.svg" width="32%" alt="LinkedIn" /></a>
+  <a href="https://github.com/vishnuraj2506-bit"><img src="./profile/cards/09-link-3-github.svg" width="32%" alt="GitHub" /></a>
+</p>
 
-## 🛠️ Technical Skills
+<p align="center">
+  <img src="./profile/cards/09-footer.svg" width="100%" alt="Thanks for visiting" />
+</p>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,html,css,js,mysql,mongodb,git,github,vscode" alt="Tools" />
-
-<br/><br/>
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge)
-
-</div>
-
-<img src="./divider.svg" width="100%" alt="" />
-
-## 💼 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🔍 **Fraud Detection Analytics** | Data analysis to identify suspicious financial transactions |
-| ✍️ **Personal Blog Website** | A responsive website built using web technologies |
-| 🛒 **E-commerce Website** | A frontend web development project |
-
-<img src="./divider.svg" width="100%" alt="" />
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=vishnuraj2506-bit&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vishnuraj2506-bit&theme=tokyonight" alt="Languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuraj2506-bit&theme=tokyo-night&hide_border=true" width="100%" alt="Activity graph" />
-
-## 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/vishnuraj2506-bit/vishnuraj2506-bit/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-
-</div>
+<!-- Animated dark-theme SVG cards rendered by profile/render.py and refreshed daily by .github/workflows/profile-cards.yml -->

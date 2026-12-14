@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="68" viewBox="0 0 340 68" fill="none"><style>
+.b{font-family:'Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif}
+.m{font-family:'JetBrains Mono','Fira Code',Consolas,ui-monospace,monospace}
+.rise{animation:rise .85s cubic-bezier(.16,1,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.fade{animation:fade .9s ease both}
+@keyframes fade{from{opacity:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .65s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.35)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.breathe{animation:breathe 2.6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.38}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-140%)}85%,100%{transform:translateX(240%)}}
+.glow{animation:glow 2.2s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.25}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="339" height="67" rx="14" fill="#111827" stroke="#23304A"/><circle cx="30" cy="34" r="14" fill="#172033" stroke="#22D3EE" stroke-opacity=".5"/><text x="30" y="38.5" text-anchor="middle" class="m" font-weight="700" font-size="12" fill="#22D3EE">E</text><text x="56" y="30" class="b" font-weight="700" font-size="15.5" fill="#F8FAFC">Email</text><text x="56" y="48" class="m" font-size="11.5" fill="#94A3B8">vishnuraj2506@gmail.com</text><rect x="18" y="64" width="304" height="2.5" rx="1.2" fill="#22D3EE" class="glow" style="animation-delay:0.0s"/></svg>
