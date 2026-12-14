@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vishnu%20Raj&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Aspiring%20Data%20Analyst&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vishnu%20Raj&fontSize=60&fontAlignY=35&animation=fadeIn&desc=Data%20Analyst%20%7C%20Full%20Stack%20Developer&descAlignY=58" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vishnu+Raj+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Python+%7C+SQL+%7C+Power+BI;Turning+raw+data+into+insights" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vishnu+Raj+%F0%9F%91%8B;B.Tech+in+AI+%26+Data+Science;Python+%7C+SQL+%7C+Power+BI;Data+Analyst+%26+Full+Stack+Developer;Turning+raw+data+into+insights" alt="Typing intro" />
 
 <img src="./dashboard.svg" width="100%" alt="Animated terminal and chart" />
 
@@ -11,20 +11,32 @@
 
 </div>
 
+<img src="./divider.svg" width="100%" alt="" />
+
 ## 🚀 About Me
 
 - 🎓 B.Tech in Artificial Intelligence & Data Science
-- 📊 Interested in Data Analytics and Business Intelligence
+- 📊 Data Analyst with an interest in Business Intelligence
+- 💻 Full Stack Developer building web applications
 - 🐍 Working with Python, Pandas and SQL
 - 📈 Building interactive dashboards using Power BI
 - 🚀 Developing real-world analytics projects
 - 🌱 Continuously learning and improving my technical skills
 
+<div align="center">
+
+<img src="./info-card.svg" width="49%" alt="Profile info card" />
+<img src="./coding.svg" width="49%" alt="Coding animation" />
+
+</div>
+
+<img src="./divider.svg" width="100%" alt="" />
+
 ## 🛠️ Technical Skills
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,mysql,mongodb,git,github,vscode" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=py,html,css,js,mysql,mongodb,git,github,vscode" alt="Tools" />
 
 <br/><br/>
 
@@ -38,6 +50,8 @@
 
 </div>
 
+<img src="./divider.svg" width="100%" alt="" />
+
 ## 💼 Featured Projects
 
 | Project | Description |
@@ -45,6 +59,8 @@
 | 🔍 **Fraud Detection Analytics** | Data analysis to identify suspicious financial transactions |
 | ✍️ **Personal Blog Website** | A responsive website built using web technologies |
 | 🛒 **E-commerce Website** | A frontend web development project |
+
+<img src="./divider.svg" width="100%" alt="" />
 
 ## 📈 GitHub Analytics
 
